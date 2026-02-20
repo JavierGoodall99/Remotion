@@ -6,15 +6,18 @@
   "license": "UNLICENSED",
   "private": true,
   "dependencies": {
-    "@remotion/cli": "4.0.425",
+    "@gsap/react": "^2.1.2",
+    "@remotion/cli": "4.0.424",
+    "@remotion/skills": "remotion-dev/skills",
+    "@remotion/tailwind-v4": "4.0.424",
+    "gsap": "^3.14.2",
     "react": "19.2.3",
     "react-dom": "19.2.3",
-    "remotion": "4.0.425",
-    "@remotion/tailwind-v4": "4.0.425",
+    "remotion": "4.0.424",
     "tailwindcss": "4.0.0"
   },
   "devDependencies": {
-    "@remotion/eslint-config-flat": "4.0.425",
+    "@remotion/eslint-config-flat": "4.0.424",
     "@types/react": "19.2.7",
     "@types/web": "0.0.166",
     "eslint": "9.19.0",
